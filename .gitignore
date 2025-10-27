@@ -1,0 +1,38 @@
+# Compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Packaging
+*.egg-info/
+*.egg
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.env/
+
+# Testing
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Type checking
+.mypy_cache/
+.pyre/
+
+# Editor
+.DS_Store
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Local data
+*.tmp
